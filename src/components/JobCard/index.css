@@ -1,92 +1,120 @@
-.job-card {
-  background-color: #272727;
-  border-radius: 15px;
-}
-.job-card-link {
+.link-item {
   text-decoration: none;
+}
+.job-item {
   display: flex;
   flex-direction: column;
-  padding: 12px;
-  margin: 15px;
+  background-color: #202020;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  margin-top: 10px;
 }
-.logo-title-container-card {
+.logo-title-location-container {
   display: flex;
-  margin: 10px;
+  flex-direction: column;
+}
+.logo-title-container {
+  display: flex;
   align-items: center;
 }
-.company-logo-card {
+.company-logo {
   width: 70px;
   height: 70px;
+  margin-right: 20px;
 }
-.job-title-card {
-  margin: 0px;
-  color: #f8fafc;
-  font-family: 'Roboto';
+.title-rating-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.title-heading {
+  color: #ffffff;
   font-size: 20px;
-  font-weight: 500;
-  margin-bottom: 10px;
+  font-weight: bold;
+  font-family: 'Roboto';
+  margin-bottom: 0px;
 }
-.rating-container-card {
+.rating-container {
   display: flex;
   align-items: center;
-  margin: 8px;
+  padding-top: 0px;
 }
-.star-icon-card {
+.rating-icon {
   color: #fbbf24;
-  width: 22px;
-  height: 22px;
-}
-.rating-number-card {
-  margin: 0px;
-  color: #f8fafc;
-  font-family: 'Roboto';
   font-size: 18px;
-  font-weight: 400;
+  margin-right: 10px;
 }
-.location-package-container-card {
-  display: flex;
-  align-items: center;
-}
-.icon-type-container-card {
-  display: flex;
-  align-items: center;
-}
-.type-icon {
+.rating-heading {
   color: #ffffff;
-  width: 20px;
-  height: 20px;
-}
-.type-text {
-  margin: 0px;
+  font-size: 18px;
+  font-weight: bold;
+
   font-family: 'Roboto';
-  color: #f8fafc;
-  font-weight: 300;
-  font-size: 15px;
 }
-.package-text {
-  margin: 0px;
-  margin-left: auto;
+
+.location-package-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.location-employee-container {
+  display: flex;
+  flex-direction: row;
+}
+.location-container {
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+  padding-left: 5px;
+}
+.location-icon {
+  color: #ffffff;
+  font-size: 22px;
+  margin-right: 6px;
+}
+.brief-case-icon {
+  color: #ffffff;
+  font-size: 22px;
+  margin-right: 10px;
+}
+.location-heading {
+  color: #ffffff;
+  font-size: 14px;
   font-family: 'Roboto';
-  color: #f8fafc;
+}
+.package-heading {
+  color: #ffffff;
+  font-size: 18px;
+  font-family: 'Roboto';
   font-weight: 500;
+}
+.employee-type-container {
+  display: flex;
+  align-items: center;
+  padding-left: 5px;
+}
+.employee-type-heading {
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Roboto';
+}
+
+.line {
+  color: #7e858e;
+  width: 100%;
+}
+.description-heading {
+  color: #ffffff;
   font-size: 20px;
-}
-.description-heading-card {
-  margin: 0px;
+  font-weight: bold;
   font-family: 'Roboto';
-  color: #ffffff;
-  font-weight: 400;
-  font-size: 17px;
+  margin-bottom: 0px;
 }
-.job-description-card {
-  margin: 0px;
-  font-family: 'Roboto';
+.description-text {
   color: #ffffff;
-  font-weight: 300;
   font-size: 15px;
-}
-@media (min-width: 768px) {
-  .job-card {
-    width: 90%;
-  }
+  line-height: 1.8;
+  font-family: 'Roboto';
 }
